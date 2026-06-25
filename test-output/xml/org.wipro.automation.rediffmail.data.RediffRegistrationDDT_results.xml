@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="3"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="11.719">
+    <properties></properties>
+
+
+
+            <testcase
+                name="tc001_login_validation_valid_Credentials"
+                time="3.901"
+                classname="org.wipro.automation.rediffmail.data.RediffRegistrationDDT">
+            </testcase>
+            <testcase
+                name="tc001_login_validation_valid_Credentials"
+                time="3.735"
+                classname="org.wipro.automation.rediffmail.data.RediffRegistrationDDT">
+            </testcase>
+            <testcase
+                name="tc001_login_validation_valid_Credentials"
+                time="4.083"
+                classname="org.wipro.automation.rediffmail.data.RediffRegistrationDDT">
+            </testcase>
+</testsuite>
